@@ -1,0 +1,23 @@
+/*reset, tipografías, variables globales*/
+/* Reset mínimo */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Variables globales */
+:root {
+    --color-primary: #0077cc;
+    --color-secondary: #ff6600;
+    --color-bg: #f9f9f9;
+    --font-main: 'Segoe UI', sans-serif;
+    --spacing: 1rem;
+}
+
+/* Tipografía global */
+body {
+    font-family: var(--font-main);
+    line-height: 1.5;
+    background-color: var(--color-bg);
+}
